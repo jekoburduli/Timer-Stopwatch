@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Timer-Stopwatch/static/css/main.729259a3.css",
+    "main.js": "/Timer-Stopwatch/static/js/main.9768daf8.js",
+    "index.html": "/Timer-Stopwatch/index.html",
+    "main.729259a3.css.map": "/Timer-Stopwatch/static/css/main.729259a3.css.map",
+    "main.9768daf8.js.map": "/Timer-Stopwatch/static/js/main.9768daf8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.729259a3.css",
+    "static/js/main.9768daf8.js"
+  ]
+}
